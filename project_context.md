@@ -14,7 +14,7 @@ Synthify Digital is a single-page web development services studio site, with pub
 
 ## Work status
 
-- In progress: use the sampled blue of the Synthify logo throughout the existing services design.
+- Completed: primary actions use the logo’s sampled #0F76B6 (white text contrast 4.90:1), with its #45B3E6 highlight on navy. Updated hero, links, icons and the contact section. GitHub Pages run 49768903389 succeeded. Local and live browser checks passed at 320, 390, 768, 1024 and 1440 px.
 
 - Completed: Syntifyy appears in the public bylines, browser title and link-preview metadata. GitHub Pages deployment 49711816104 passed. Local and live browser checks passed at five widths, including the portfolio and official UAE contacts.
 
@@ -34,6 +34,7 @@ Portfolio services, portfolio archive, contact details and three featured projec
 
 | Date | Request | Status |
 | --- | --- | --- |
+| 2026-12-16 | Match the approved services design to the blue in the Synthify logo. | Completed, published and verified. |
 | 2026-12-16 | Use Syntifyy for the developer credit. | Published and verified. |
 | 2026-12-16 | Publish a separate branded services site based on Abdul Nafa’s work, informed by ten studio references. | Completed and live at https://abdulnafa.github.io/synthify-digital-services/ |
 | 2026-12-16 | Route project inquiries to Synthify in the UAE. | Completed. Official contact page, email, click-to-call and Dubai office location verified on the live site after deployment 49711152752. Browser checks passed at all five widths; mobile evidence is in testing/contact-mobile.png. |
