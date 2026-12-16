@@ -2,7 +2,7 @@
 
 ## Overview
 
-Synthify Digital is a single-page web development services studio site, built for Abdul Nafa. The public services, project examples and inquiry details come from https://abdulnafaportfolio.online/. The working brand combines the Synthify mark with a Digital qualifier.
+Synthify Digital is a single-page web development services studio site, built for Abdul Nafa. The services and project examples come from https://abdulnafaportfolio.online/. Synthify handles project inquiries from Dubai using its official company contacts. The working brand combines the Synthify mark with a Digital qualifier.
 
 ## Requirements and decisions
 
@@ -17,7 +17,7 @@ Synthify Digital is a single-page web development services studio site, built fo
 - Completed on 2026-12-16: verified the portfolio services and ten studio references.
 - Completed: site built, production bundle generated and responsive local browser QA passed.
 - Completed: GitHub Pages published the site. The public browser checks passed at all five widths.
-- In progress, pending or blocked: none. No client input is required.
+- In progress: update and publish UAE contact details verified against https://synthify.ae/contact-us/. No client input is required.
 
 ## Validation
 

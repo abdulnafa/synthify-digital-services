@@ -8,3 +8,5 @@
 - Keep client-facing messages short and WhatsApp-ready. User updates are in Roman Urdu.
 - Working title chosen for this build: Synthify Digital. No client input is currently needed.
 - Delivered as a public one-page site at https://abdulnafa.github.io/synthify-digital-services/ in its own repository. Six services and three featured projects are live; the portfolio and inquiry actions use the developer’s existing pages. Public desktop and mobile browser checks passed.
+
+- The UAE team handles inquiries. Use the official Synthify contact page, info@synthify.ae, +971 56 196 2029 and Dubai, UAE. The work section links to the portfolio of Abdul Nafa.

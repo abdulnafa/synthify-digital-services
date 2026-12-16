@@ -2,8 +2,10 @@ import { Braces, Gauge, Layers3, PanelsTopLeft, ShoppingBag, WandSparkles } from
 
 export const profile = {
   portfolio: 'https://abdulnafaportfolio.online/portfolio',
-  contact: 'https://abdulnafaportfolio.online/contact',
-  email: 'developerabdulnafa@gmail.com',
+  contact: 'https://synthify.ae/contact-us/',
+  email: 'info@synthify.ae',
+  phone: '+971 56 196 2029',
+  location: 'Dubai, UAE',
 }
 
 export const services = [

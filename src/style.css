@@ -107,7 +107,10 @@ h2 { font-size: clamp(44px, 5.6vw, 88px); letter-spacing: -.06em; line-height: 1
 .contact-action > p { font-size: clamp(17px,1.45vw,22px); line-height: 1.55; color: #163e4b; max-width: 34ch; margin-bottom: 23px; }
 .light { background: #0a2936; color: white; }
 .light:hover { background: #114555; transform: translateY(-2px); }
-.email { font-size: 13px; color: #284d59; margin-top: 11px; padding-block: 9px; text-decoration: underline; text-underline-offset: 4px; }
+.contact-details { display: grid; justify-items: start; margin-top: 16px; color: #284d59; font-size: 15px; font-style: normal; }
+.contact-details > * { display: flex; align-items: center; gap: 10px; min-height: 40px; }
+.contact-details a { text-decoration: underline; text-underline-offset: 4px; }
+.contact-details a:hover { color: #061f2d; }
 .foot { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 95px; }
 .foot > span { color: #a5b9c5; font-size: 13px; }
 .back { font-size: 13px; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }

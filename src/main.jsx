@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { AnimatePresence, MotionConfig, motion, useReducedMotion } from 'motion/react'
-import { ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, Menu, Minus, Plus, X } from 'lucide-react'
+import { ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, Mail, MapPin, Menu, Minus, Phone, Plus, X } from 'lucide-react'
 import { profile, projects, services } from './content'
 import './style.css'
 
@@ -116,9 +116,13 @@ function Work() {
 function Contact() {
   return <section className="contact" id="contact" aria-labelledby="contact-title"><div className="wrap contact-layout">
     <div><p className="section-label">Get in touch</p><h2 id="contact-title">Have a project<br />in mind?</h2></div>
-    <div className="contact-action"><p>Tell me what you’re building, who it’s for and when you’d like to launch.</p>
+    <div className="contact-action"><p>Tell our UAE team what you’re building and when you’d like to launch.</p>
       <a className="button light" {...external} href={profile.contact}>{inquiry} <ArrowUpRight size={18} /></a>
-      <a className="email" href={'mailto:' + profile.email}>{profile.email}</a>
+      <address className="contact-details">
+        <a href={'mailto:' + profile.email}><Mail size={17} aria-hidden="true" />{profile.email}</a>
+        <a href={'tel:' + profile.phone.replaceAll(' ', '')}><Phone size={17} aria-hidden="true" />{profile.phone}</a>
+        <span><MapPin size={17} aria-hidden="true" />{profile.location}</span>
+      </address>
     </div>
   </div></section>
 }

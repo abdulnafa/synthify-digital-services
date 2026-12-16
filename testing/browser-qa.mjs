@@ -73,12 +73,30 @@ async function checkLinksAndImages(page) {
     return []
   }))
   assert.deepEqual(broken, [], 'Broken destinations')
-  const contact = await page.locator('#contact a[href]').evaluateAll(links => links.map(link => link.href))
-  assert.ok(contact.some(href => {
+  const contact = page.locator('#contact')
+  const allowedDestinations = new Set([
+    'mailto:info@synthify.ae',
+    'tel:+971561962029',
+    'https://synthify.ae/contact-us/',
+  ])
+  const contactLinks = await contact.locator('a[href]').evaluateAll(links => links.map(link => link.href))
+  for (const href of contactLinks) {
     const url = new URL(href)
-    return (url.protocol === 'mailto:' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(url.pathname)) ||
-      (url.protocol === 'https:' && /^(www\.)?abdulnafaportfolio\.online$/.test(url.hostname))
-  }), 'Missing inquiry email or verified portfolio contact link')
+    if (url.protocol === 'mailto:') url.search = ''
+    assert.ok(allowedDestinations.has(url.href), `Unexpected inquiry destination: ${href}`)
+  }
+  for (const [href, label] of [
+    ['mailto:info@synthify.ae', 'info@synthify.ae'],
+    ['tel:+971561962029', '+971 56 196 2029'],
+  ]) {
+    const link = contact.getByRole('link', { name: label, exact: false })
+    assert.ok(await link.isVisible(), `Missing visible contact link: ${label}`)
+    assert.equal(await link.getAttribute('href'), href)
+  }
+  assert.match(await contact.innerText(), /Dubai,\s*(?:UAE|United Arab Emirates)/i)
+  const portfolio = page.locator('#work').getByRole('link', { name: /full portfolio/i })
+  assert.ok(await portfolio.isVisible())
+  assert.equal(await portfolio.getAttribute('href'), 'https://abdulnafaportfolio.online/portfolio')
   const images = page.locator('main img')
   for (const img of await images.all()) {
     await img.scrollIntoViewIfNeeded()

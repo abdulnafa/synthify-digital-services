@@ -1,6 +1,6 @@
 # Synthify Digital
 
-A single-page web development services site for Abdul Nafa. The six services, featured project previews and inquiry links come from his public portfolio. The dark navy and cyan identity uses the Synthify mark and an original metallic ribbon illustration.
+A single-page web development services site for Abdul Nafa. The six services and featured project previews come from his public portfolio. Synthify’s Dubai team handles project inquiries. The dark navy and cyan identity uses the Synthify mark and an original metallic ribbon illustration.
 
 [Open the website](https://abdulnafa.github.io/synthify-digital-services/) · [Browse Abdul Nafa’s full portfolio](https://abdulnafaportfolio.online/portfolio)
 
@@ -8,7 +8,7 @@ A single-page web development services site for Abdul Nafa. The six services, fe
 
 Use Node.js 22. Install packages with `npm ci`, start the development server with `npm run dev`, or build the production site with `npm run build`. GitHub Actions publishes the production build to GitHub Pages when main changes.
 
-The site uses React, Vite, Motion and Lucide. Service descriptions, project links and inquiry details live in `src/content.js`. The contact action opens Abdul Nafa’s existing inquiry page. Email is available as a second contact option.
+The site uses React, Vite, Motion and Lucide. Service descriptions, project links and inquiry details live in `src/content.js`. The contact action opens [Synthify’s UAE contact page](https://synthify.ae/contact-us/). The contact section also provides direct email and phone links.
 
 ## Design references
 
