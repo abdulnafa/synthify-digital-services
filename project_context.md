@@ -14,6 +14,8 @@ Synthify Digital is a single-page web development services studio site, with pub
 
 ## Work status
 
+- In progress: add missing React.js, Tailwind CSS, Next.js and n8n skills to the existing service panels. Next.js already appears in an InsureHire GCC project description.
+
 - Completed: primary actions use the logo’s sampled #0F76B6 (white text contrast 4.90:1), with its #45B3E6 highlight on navy. Updated hero, links, icons and the contact section. GitHub Pages run 49768903389 succeeded. Local and live browser checks passed at 320, 390, 768, 1024 and 1440 px.
 
 - Completed: Syntifyy appears in the public bylines, browser title and link-preview metadata. GitHub Pages deployment 49711816104 passed. Local and live browser checks passed at five widths, including the portfolio and official UAE contacts.
