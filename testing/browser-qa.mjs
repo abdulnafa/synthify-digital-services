@@ -42,7 +42,14 @@ async function openSite(browser, width, height, reducedMotion = 'no-preference')
   assert.ok(response?.ok(), `Website failed to load at ${baseURL}`)
   await page.locator('h1').waitFor()
   await page.evaluate(() => document.fonts.ready)
-  assert.match(await page.title(), /synthify/i)
+  assert.match(await page.title(), /web development by Syntifyy/i)
+  for (const selector of ['.hero .role', 'footer .foot > span']) {
+    assert.equal(await page.locator(selector).innerText(), 'Web development by Syntifyy')
+  }
+  for (const selector of ['meta[name="description"]', 'meta[property="og:title"]', 'meta[property="og:description"]']) {
+    assert.match(await page.locator(selector).getAttribute('content'), /by Syntifyy/)
+  }
+  assert.doesNotMatch(await page.locator('body').innerText(), /abdul\s*nafa/i)
   assert.ok((await page.locator('h1').innerText()).trim(), 'Empty primary heading')
   assert.equal(await page.locator('vite-error-overlay, nextjs-portal [data-nextjs-dialog-overlay]').count(), 0)
   return page

@@ -55,11 +55,11 @@ function Hero() {
   const reduced = useReducedMotion()
   return <section className="hero" aria-labelledby="hero-title"><div className="wrap hero-layout">
     <div className="hero-copy">
-      <p className="role"><span aria-hidden="true" />Web development by Abdul Nafa</p>
+      <p className="role"><span aria-hidden="true" />Web development by Syntifyy</p>
       <h1 id="hero-title">{['Websites, stores', '& web apps.'].map((line, i) =>
         <span className="line-mask" key={line}><motion.span initial={reduced ? false : { y: '65%', opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: .72, delay: i * .09, ease: easing }}>{line}</motion.span></span>
       )}</h1>
-      <p className="hero-intro">I build WordPress websites, online stores and custom applications for businesses that need more from the web.</p>
+      <p className="hero-intro">We build WordPress websites, online stores and custom applications for businesses that need more from the web.</p>
       <div className="hero-actions">
         <a className="button primary" href="#services">Explore services <ArrowDown size={17} /></a>
         <a className="text-action" href="#work">View work <ArrowRight size={17} /></a>
@@ -77,7 +77,7 @@ function Services() {
   return <section className="section services" id="services" aria-labelledby="services-title"><div className="wrap service-layout">
     <div className="service-intro">
       <p className="section-label">Services</p>
-      <h2 id="services-title">What I build.</h2>
+      <h2 id="services-title">What we build.</h2>
       <p>From a first website to a custom platform, find the right approach for your project.</p>
       <a className="inline-link" href="#contact">Discuss your project <ArrowUpRight size={17} /></a>
     </div>
@@ -130,7 +130,7 @@ function Contact() {
 function App() {
   return <MotionConfig reducedMotion="user"><a className="skip" href="#main">Skip to content</a><div id="top"><Header /></div>
     <main id="main"><Hero /><Services /><Work /><Contact /></main>
-    <footer><div className="wrap foot"><Brand /><span>Web development by Abdul Nafa</span><a href="#top" className="back">Back to top <ArrowUp size={15}/></a></div></footer>
+    <footer><div className="wrap foot"><Brand /><span>Web development by Syntifyy</span><a href="#top" className="back">Back to top <ArrowUp size={15}/></a></div></footer>
   </MotionConfig>
 }
 createRoot(document.getElementById('root')).render(<App />)
