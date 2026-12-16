@@ -14,7 +14,7 @@ Synthify Digital is a single-page web development services studio site, with pub
 
 ## Work status
 
-- In progress: replace the personal developer credit with Syntifyy in the landing page, footer and metadata. Retain existing portfolio and official UAE contact destinations.
+- Completed: Syntifyy appears in the public bylines, browser title and link-preview metadata. GitHub Pages deployment 49711816104 passed. Local and live browser checks passed at five widths, including the portfolio and official UAE contacts.
 
 - Completed on 2026-12-16: verified the portfolio services and ten studio references.
 - Completed: site built, production bundle generated and responsive local browser QA passed.
@@ -32,5 +32,6 @@ Portfolio services, portfolio archive, contact details and three featured projec
 
 | Date | Request | Status |
 | --- | --- | --- |
+| 2026-12-16 | Use Syntifyy for the developer credit. | Published and verified. |
 | 2026-12-16 | Publish a separate branded services site based on Abdul Nafa’s work, informed by ten studio references. | Completed and live at https://abdulnafa.github.io/synthify-digital-services/ |
 | 2026-12-16 | Route project inquiries to Synthify in the UAE. | Completed. Official contact page, email, click-to-call and Dubai office location verified on the live site after deployment 49711152752. Browser checks passed at all five widths; mobile evidence is in testing/contact-mobile.png. |
