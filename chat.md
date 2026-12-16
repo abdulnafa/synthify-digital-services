@@ -11,3 +11,5 @@
 
 - The user chose the spelling Syntifyy for public developer credits, including page previews. The full portfolio link is still required.
 - The UAE team handles inquiries. Use the official Synthify contact page, info@synthify.ae, +971 56 196 2029 and Dubai, UAE. The work section links to the portfolio of Abdul Nafa.
+
+- Approved palette for the services website: use the Synthify logo primary blue #0F76B6 and its highlight #45B3E6. The user approved the rest of the design.

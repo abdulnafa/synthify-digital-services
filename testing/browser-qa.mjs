@@ -169,6 +169,10 @@ async function capture(page, name) {
 const browser = await launchBrowser()
 try {
   const desktop = await openSite(browser, 1440, 900)
+  for (const action of await desktop.locator('.hero-actions .button, #contact .button').all()) {
+    const fill = await action.evaluate(el => getComputedStyle(el).backgroundColor)
+    assert.equal(fill, 'rgb(15, 118, 182)', 'Project actions should use the primary logo blue')
+  }
   await capture(desktop, 'desktop.png')
   await checkOverflow(desktop)
   await checkServices(desktop)

@@ -14,6 +14,8 @@ Synthify Digital is a single-page web development services studio site, with pub
 
 ## Work status
 
+- In progress: use the sampled blue of the Synthify logo throughout the existing services design.
+
 - Completed: Syntifyy appears in the public bylines, browser title and link-preview metadata. GitHub Pages deployment 49711816104 passed. Local and live browser checks passed at five widths, including the portfolio and official UAE contacts.
 
 - Completed on 2026-12-16: verified the portfolio services and ten studio references.

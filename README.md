@@ -1,6 +1,6 @@
 # Synthify Digital
 
-A single-page website presenting web development services by Syntifyy. The six services and featured project previews draw on the linked portfolio. Synthify’s Dubai team handles project inquiries. The dark navy and cyan identity uses the Synthify mark and an original metallic ribbon illustration.
+A single-page website presenting web development services by Syntifyy. The six services and featured project previews draw on the linked portfolio. Synthify’s Dubai team handles project inquiries. The dark navy and logo-blue identity uses the Synthify mark and an original metallic ribbon illustration.
 
 [Open the website](https://abdulnafa.github.io/synthify-digital-services/) · [Browse the full portfolio](https://abdulnafaportfolio.online/portfolio)
 
