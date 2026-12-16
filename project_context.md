@@ -16,11 +16,18 @@ Synthify Digital is a single-page web development services studio site, built fo
 
 - Completed on 2026-12-16: verified the portfolio services and ten studio references.
 - Completed: site built, production bundle generated and responsive local browser QA passed.
-- In progress: GitHub Pages publication and public smoke test.
-- Blocked or waiting on client: none.
+- Completed: GitHub Pages published the site. The public browser checks passed at all five widths.
+- In progress, pending or blocked: none. No client input is required.
 
 ## Validation
 
 Portfolio services, portfolio archive, contact details and three featured project URLs were checked against the public source.
 - Production build passed. Local Playwright checks passed at 320, 390, 768, 1024 and 1440 pixels, including service panels, keyboard, mobile navigation, image decoding, reduced motion and overflow.
 - Desktop and mobile screenshots are retained in testing/. The hero artwork edges were blended into the navy background following visual review.
+- On 2026-12-16 the public homepage returned HTTP 200 with the expected title. GitHub Actions deployment 49707359599 succeeded. The same browser suite passed on the live subpath. Desktop, mobile and portfolio visual evidence are in the testing directory.
+
+## Client communication log
+
+| Date | Request | Status |
+| --- | --- | --- |
+| 2026-12-16 | Publish a separate branded services site based on Abdul Nafa’s work, informed by ten studio references. | Completed and live at https://abdulnafa.github.io/synthify-digital-services/ |

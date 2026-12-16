@@ -7,3 +7,4 @@
 - The user wants professional animation and design informed by ten services websites.
 - Keep client-facing messages short and WhatsApp-ready. User updates are in Roman Urdu.
 - Working title chosen for this build: Synthify Digital. No client input is currently needed.
+- Delivered as a public one-page site at https://abdulnafa.github.io/synthify-digital-services/ in its own repository. Six services and three featured projects are live; the portfolio and inquiry actions use the developer’s existing pages. Public desktop and mobile browser checks passed.
