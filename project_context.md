@@ -14,7 +14,7 @@ Synthify Digital is a single-page web development services studio site, with pub
 
 ## Work status
 
-- In progress: add missing React.js, Tailwind CSS, Next.js and n8n skills to the existing service panels. Next.js already appears in an InsureHire GCC project description.
+- Completed: React.js, Tailwind CSS and Next.js are listed under Responsive frontend; n8n is listed under AI-assisted workflows. Local and live tests verified each skill appears once in the service panels at 390 and 1440 px. The general browser suite passed at all five widths. GitHub Pages run 49774611153 succeeded.
 
 - Completed: primary actions use the logo’s sampled #0F76B6 (white text contrast 4.90:1), with its #45B3E6 highlight on navy. Updated hero, links, icons and the contact section. GitHub Pages run 49768903389 succeeded. Local and live browser checks passed at 320, 390, 768, 1024 and 1440 px.
 
@@ -40,3 +40,4 @@ Portfolio services, portfolio archive, contact details and three featured projec
 | 2026-12-16 | Use Syntifyy for the developer credit. | Published and verified. |
 | 2026-12-16 | Publish a separate branded services site based on Abdul Nafa’s work, informed by ten studio references. | Completed and live at https://abdulnafa.github.io/synthify-digital-services/ |
 | 2026-12-16 | Route project inquiries to Synthify in the UAE. | Completed. Official contact page, email, click-to-call and Dubai office location verified on the live site after deployment 49711152752. Browser checks passed at all five widths; mobile evidence is in testing/contact-mobile.png. |
+| 2026-12-16 | Add missing frontend and AI workflow skills on the digital services website. | Completed, published and verified. |
